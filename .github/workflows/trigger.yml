@@ -7,7 +7,8 @@ on:
   workflow_dispatch:
     inputs:
       package-names:
-        description: Comma-separated list of package names (e.g. "typescript,python" or single "typescript")
+        description: Comma-separated language names or helpers (e.g. "typescript,python,create-lang,setup-lang,nursery")
+        required: true
         type: string
       dry-run:
         description: Dry run (no publish)
@@ -20,31 +21,25 @@ jobs:
     outputs:
       matrix: ${{ steps.set-matrix.outputs.matrix }}
     steps:
+      - uses: actions/checkout@v7
       - name: Set matrix
         id: set-matrix
-        run: |
-          # Split comma-separated package names into JSON array
-          IFS=',' read -ra PACKAGES <<< "${{ inputs.package-names }}"
-          # Trim whitespace and create JSON array
-          JSON="["
-          for i in "${!PACKAGES[@]}"; do
-            PKG=$(echo "${PACKAGES[$i]}" | xargs)
-            if [ $i -gt 0 ]; then
-              JSON+=","
-            fi
-            JSON+="\"$PKG\""
-          done
-          JSON+="]"
-          echo "matrix=$JSON" >> $GITHUB_OUTPUT
+        env:
+          PACKAGE_NAMES: ${{ inputs.package-names }}
+        run: node .github/scripts/release-matrix.mjs
 
   npm-publish:
     needs: prepare
+    permissions:
+      contents: read
+      id-token: write
     strategy:
+      fail-fast: false
+      max-parallel: 4
       matrix:
-        package-name: ${{ fromJson(needs.prepare.outputs.matrix) }}
-    uses: ast-grep/langs/.github/workflows/release.yml@main
+        include: ${{ fromJson(needs.prepare.outputs.matrix) }}
+    uses: ./.github/workflows/release.yml
     with:
-      directory: packages/${{ matrix.package-name }}
+      directory: ${{ matrix.directory }}
+      prebuild: ${{ matrix.prebuild }}
       dry-run: ${{ inputs.dry-run }}
-    secrets:
-      NODE_AUTH_TOKEN: ${{secrets.NODE_AUTH_TOKEN}}

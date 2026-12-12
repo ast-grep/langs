@@ -1,5 +1,11 @@
 # @ast-grep/create-lang
 
+## 0.0.10
+
+### Patch Changes
+
+- Release updated language packages and helpers through npm trusted publishing.
+
 ## 0.0.8
 
 ### Patch Changes

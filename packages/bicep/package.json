@@ -1,6 +1,6 @@
 {
   "name": "@ast-grep/lang-bicep",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "Azure Bicep language support for ast-grep",
   "main": "index.js",
   "scripts": {
@@ -27,7 +27,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@ast-grep/setup-lang": "0.0.6"
+    "@ast-grep/setup-lang": "0.0.7"
   },
   "peerDependencies": {
     "tree-sitter-cli": "0.26.7"
@@ -38,7 +38,7 @@
     }
   },
   "devDependencies": {
-    "@ast-grep/nursery": "0.0.9",
+    "@ast-grep/nursery": "0.0.10",
     "tree-sitter-cli": "0.26.7",
     "tree-sitter-bicep": "1.1.0"
   },
@@ -51,5 +51,10 @@
       "@ast-grep/lang-bicep",
       "tree-sitter-cli"
     ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ast-grep/langs.git",
+    "directory": "packages/bicep"
   }
 }

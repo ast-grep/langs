@@ -1,5 +1,14 @@
 # @ast-grep/lang-typescript
 
+## 0.0.8
+
+### Patch Changes
+
+- 3195a66: chore(deps): update dependency tree-sitter-cli to v0.26.7
+- Release updated language packages and helpers through npm trusted publishing.
+- Updated dependencies
+  - @ast-grep/setup-lang@0.0.7
+
 ## 0.0.7
 
 ### Patch Changes

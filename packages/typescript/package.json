@@ -1,6 +1,6 @@
 {
   "name": "@ast-grep/lang-typescript",
-  "version": "0.0.7",
+  "version": "0.0.8",
   "description": "",
   "main": "index.js",
   "scripts": {
@@ -25,7 +25,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@ast-grep/setup-lang": "0.0.6"
+    "@ast-grep/setup-lang": "0.0.7"
   },
   "peerDependencies": {
     "tree-sitter-cli": "0.26.7"
@@ -36,7 +36,7 @@
     }
   },
   "devDependencies": {
-    "@ast-grep/nursery": "0.0.9",
+    "@ast-grep/nursery": "0.0.10",
     "tree-sitter-cli": "0.26.7",
     "tree-sitter-typescript": "0.23.2"
   },
@@ -49,5 +49,10 @@
       "@ast-grep/lang-typescript",
       "tree-sitter-cli"
     ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ast-grep/langs.git",
+    "directory": "packages/typescript"
   }
 }

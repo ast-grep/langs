@@ -1,5 +1,11 @@
 # @ast-grep/setup-lang
 
+## 0.0.7
+
+### Patch Changes
+
+- Release updated language packages and helpers through npm trusted publishing.
+
 ## 0.0.6
 
 ### Patch Changes

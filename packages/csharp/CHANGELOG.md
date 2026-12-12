@@ -1,5 +1,15 @@
 # @ast-grep/lang-csharp
 
+## 0.0.7
+
+### Patch Changes
+
+- 3195a66: chore(deps): update dependency tree-sitter-cli to v0.26.7
+- 23f9dee: chore(deps): update dependency tree-sitter-c-sharp to v0.23.5
+- Release updated language packages and helpers through npm trusted publishing.
+- Updated dependencies
+  - @ast-grep/setup-lang@0.0.7
+
 ## 0.0.6
 
 ### Patch Changes

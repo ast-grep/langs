@@ -11,17 +11,18 @@ on:
         description: The working directory of the package, useful for monorepos
         default: .
         type: string
+      prebuild:
+        description: Whether the package needs native parser binaries
+        type: boolean
+        default: true
       dry-run:
         description: Dry run (no publish)
         type: boolean
         default: false
-    secrets:
-      NODE_AUTH_TOKEN:
-        description: An authentication token for npm
-        required: true
 
 jobs:
   prebuild:
+    if: ${{ inputs.prebuild }}
     name: Build NodeJS binaries on ${{matrix.os}}
     runs-on: ${{matrix.os}}
     strategy:
@@ -46,8 +47,8 @@ jobs:
       - name: Set up NodeJS
         uses: actions/setup-node@v7
         with:
+          node-version: 24
           cache: pnpm
-          registry-url: https://registry.npmjs.org/
       - name: Install dependencies
         run: pnpm install
       - name: Build x64 binary
@@ -68,6 +69,10 @@ jobs:
   package:
     name: Publish NodeJS package
     needs: [prebuild]
+    if: ${{ !cancelled() && (needs.prebuild.result == 'success' || needs.prebuild.result == 'skipped') }}
+    permissions:
+      contents: read
+      id-token: write
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -83,17 +88,19 @@ jobs:
       - name: Set up NodeJS
         uses: actions/setup-node@v7
         with:
+          node-version: 24
           cache: pnpm
-          registry-url: https://registry.npmjs.org/
       - name: Install dependencies
         run: pnpm install
       - name: Download binaries
+        if: ${{ inputs.prebuild }}
         uses: actions/download-artifact@v5
         with:
           path: ${{inputs.directory}}/prebuilds
           pattern: prebuild-${{steps.package.outputs.name}}-*
           # merge-multiple: true
       - name: Rename artifacts to old format
+        if: ${{ inputs.prebuild }}
         shell: bash
         run: |
           cd ${{inputs.directory}}/prebuilds
@@ -104,18 +111,17 @@ jobs:
             fi
           done
       - name: Move sources
+        if: ${{ inputs.prebuild }}
         run: pnpm source
         working-directory: ${{inputs.directory}}
       - name: Check binaries
         run: tree
         working-directory: ${{inputs.directory}}
       - name: Publish Dry Run
-        run: pnpm publish --dry-run
+        run: npm publish --dry-run --access public
         if: ${{ inputs.dry-run }}
         working-directory: ${{inputs.directory}}
       - name: Publish to npm
-        run: pnpm publish
+        run: npm publish --access public
         if: ${{ !inputs.dry-run }}
-        env:
-          NODE_AUTH_TOKEN: ${{secrets.NODE_AUTH_TOKEN}}
         working-directory: ${{inputs.directory}}

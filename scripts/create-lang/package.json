@@ -1,6 +1,6 @@
 {
   "name": "@ast-grep/create-lang",
-  "version": "0.0.9",
+  "version": "0.0.10",
   "private": false,
   "description": "",
   "main": "index.js",
@@ -33,5 +33,10 @@
     "@types/node": "24.19.5",
     "@types/prompts": "^2.4.9",
     "typescript": "^5.7.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ast-grep/langs.git",
+    "directory": "scripts/create-lang"
   }
 }

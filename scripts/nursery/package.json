@@ -1,6 +1,6 @@
 {
   "name": "@ast-grep/nursery",
-  "version": "0.0.9",
+  "version": "0.0.10",
   "private": false,
   "description": "",
   "main": "index.js",
@@ -21,5 +21,10 @@
   "devDependencies": {
     "typescript": "^5.7.3",
     "@types/node": "24.19.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ast-grep/langs.git",
+    "directory": "scripts/nursery"
   }
 }
