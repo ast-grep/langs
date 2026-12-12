@@ -60,7 +60,7 @@ jobs:
         run: pnpm test
         working-directory: ${{inputs.directory}}
       - name: Upload binaries
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           path: ${{inputs.directory}}/**/parser.so
           name: prebuild-${{steps.package.outputs.name}}-${{runner.os}}-${{runner.arch}}
@@ -94,7 +94,7 @@ jobs:
         run: pnpm install
       - name: Download binaries
         if: ${{ inputs.prebuild }}
-        uses: actions/download-artifact@v5
+        uses: actions/download-artifact@v8
         with:
           path: ${{inputs.directory}}/prebuilds
           pattern: prebuild-${{steps.package.outputs.name}}-*
