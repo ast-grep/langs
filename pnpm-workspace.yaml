@@ -2,3 +2,38 @@ packages:
   - 'packages/*'
   - 'scripts/*'
 
+allowBuilds:
+  '@derekstride/tree-sitter-sql': true
+  '@tree-sitter-grammars/tree-sitter-lua': true
+  '@tree-sitter-grammars/tree-sitter-markdown': true
+  '@tree-sitter-grammars/tree-sitter-toml': true
+  '@tree-sitter-grammars/tree-sitter-yaml': true
+  dprint: true
+  tree-sitter: true
+  tree-sitter-angular: true
+  tree-sitter-bash: true
+  tree-sitter-bicep: true
+  tree-sitter-c: true
+  tree-sitter-c-sharp: true
+  tree-sitter-cli: true
+  tree-sitter-cpp: true
+  tree-sitter-css: true
+  tree-sitter-dart: true
+  tree-sitter-elixir: true
+  tree-sitter-gdscript: true
+  tree-sitter-glimmer-javascript: true
+  tree-sitter-glimmer-typescript: true
+  tree-sitter-go: true
+  tree-sitter-haskell: true
+  tree-sitter-html: true
+  tree-sitter-java: true
+  tree-sitter-javascript: true
+  tree-sitter-json: true
+  tree-sitter-kotlin: true
+  tree-sitter-php: true
+  tree-sitter-python: true
+  tree-sitter-ruby: true
+  tree-sitter-rust: true
+  tree-sitter-scala: true
+  tree-sitter-swift: true
+  tree-sitter-typescript: true
