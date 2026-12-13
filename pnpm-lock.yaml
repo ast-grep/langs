@@ -12,8 +12,8 @@ importers:
         specifier: ^2.28.1
         version: 2.31.1(@types/node@24.19.5)
       dprint:
-        specifier: 0.66.3
-        version: 0.66.3
+        specifier: 0.67.1
+        version: 0.67.1
       husky:
         specifier: 9.1.7
         version: 9.1.7
@@ -25,14 +25,14 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-angular:
         specifier: 0.9.2
-        version: 0.9.2(tree-sitter@0.22.4)
+        version: 0.9.2(tree-sitter@0.21.1)
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -41,11 +41,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-bash:
         specifier: 0.25.1
         version: 0.25.1
@@ -57,11 +57,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-bicep:
         specifier: 1.1.0
         version: 1.1.0(tree-sitter@0.22.4)
@@ -73,11 +73,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-c:
         specifier: 0.24.1
         version: 0.24.1(tree-sitter@0.22.4)
@@ -89,11 +89,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -105,11 +105,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-c-sharp:
         specifier: 0.23.5
         version: 0.23.5
@@ -121,11 +121,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -137,11 +137,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -153,17 +153,17 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
       tree-sitter-elixir:
         specifier: 0.3.5
-        version: 0.3.5(tree-sitter@0.22.4)
+        version: 0.3.5(tree-sitter@0.21.1)
 
   packages/gdscript:
     dependencies:
@@ -185,43 +185,43 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
       tree-sitter-glimmer-javascript:
         specifier: 0.2.0
-        version: 0.2.0(tree-sitter@0.22.4)
+        version: 0.2.0(tree-sitter@0.21.1)
 
   packages/glimmer-typescript:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
       tree-sitter-glimmer-typescript:
         specifier: 0.3.0
-        version: 0.3.0(tree-sitter@0.22.4)
+        version: 0.3.0(tree-sitter@0.21.1)
 
   packages/go:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -233,11 +233,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -249,11 +249,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -265,11 +265,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -281,11 +281,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -297,11 +297,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -313,27 +313,27 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
       tree-sitter-kotlin:
         specifier: 0.3.8
-        version: 0.3.8(tree-sitter@0.22.4)
+        version: 0.3.8(tree-sitter@0.21.1)
 
   packages/lua:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       '@tree-sitter-grammars/tree-sitter-lua':
         specifier: 0.4.1
         version: 0.4.1(tree-sitter@0.22.4)
@@ -345,14 +345,14 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       '@tree-sitter-grammars/tree-sitter-markdown':
         specifier: 0.3.2
-        version: 0.3.2(tree-sitter@0.22.4)
+        version: 0.3.2(tree-sitter@0.21.1)
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -361,11 +361,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -377,11 +377,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -393,11 +393,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -409,11 +409,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -425,11 +425,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -441,14 +441,14 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       '@derekstride/tree-sitter-sql':
         specifier: 0.3.11
-        version: 0.3.11(tree-sitter@0.22.4)
+        version: 0.3.11(tree-sitter@0.21.1)
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -457,11 +457,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -473,7 +473,7 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: workspace:*
@@ -489,11 +489,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -505,11 +505,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -521,11 +521,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       '@tree-sitter-grammars/tree-sitter-yaml':
         specifier: 0.7.1
         version: 0.7.1(tree-sitter@0.22.4)
@@ -608,6 +608,7 @@ packages:
     engines: {node: '>= 20.0.0'}
     cpu: [arm64]
     os: [linux]
+    libc: [glibc]
 
   '@ast-grep/napi-linux-arm64-musl@0.40.5':
     resolution: {integrity: sha512-/qKsmds5FMoaEj6FdNzepbmLMtlFuBLdrAn9GIWCqOIcVcYvM1Nka8+mncfeXB/MFZKOrzQsQdPTWqrrQzXLrA==}
@@ -620,6 +621,7 @@ packages:
     engines: {node: '>= 20.0.0'}
     cpu: [arm64]
     os: [linux]
+    libc: [musl]
 
   '@ast-grep/napi-linux-x64-gnu@0.40.5':
     resolution: {integrity: sha512-DP4oDbq7f/1A2hRTFLhJfDFR6aI5mRWdEfKfHzRItmlKsR9WlcEl1qDJs/zX9R2EEtIDsSKRzuJNfJllY3/W8Q==}
@@ -632,6 +634,7 @@ packages:
     engines: {node: '>= 20.0.0'}
     cpu: [x64]
     os: [linux]
+    libc: [glibc]
 
   '@ast-grep/napi-linux-x64-musl@0.40.5':
     resolution: {integrity: sha512-BRZUvVBPUNpWPo6Ns8chXVzxHPY+k9gpsubGTHy92Q26ecZULd/dTkWWdnvfhRqttsSQ9Pe/XQdi5+hDQ6RYcg==}
@@ -644,6 +647,7 @@ packages:
     engines: {node: '>= 20.0.0'}
     cpu: [x64]
     os: [linux]
+    libc: [musl]
 
   '@ast-grep/napi-win32-arm64-msvc@0.40.5':
     resolution: {integrity: sha512-y95zSEwc7vhxmcrcH0GnK4ZHEBQrmrszRBNQovzaciF9GUqEcCACNLoBesn4V47IaOp4fYgD2/EhGRTIBFb2Ug==}
@@ -689,11 +693,17 @@ packages:
     resolution: {integrity: sha512-C+AWyTwnOGXnZ1UnRbnLgsdcmKLTUSi2qATC8dUYQ43E0x4QGLevfpw9bwrmSUM31K3PK5bB/nII0AHj772pZA==}
     engines: {node: '>= 20.0.0'}
 
+  '@ast-grep/nursery@0.0.10':
+    resolution: {integrity: sha512-VDYiwszz/LAJxRIS3TSl43ZUN+ct7QULmEqi8rngRFppLxIjqgSXfWsDn8sx9Qv2cnICUSAZLmNpXfWBPQv2Rw==}
+
   '@ast-grep/nursery@0.0.9':
     resolution: {integrity: sha512-a2jsZs27TikOg35gRIfmSDzcEZLuki3pVhwmndSY7tfkn2AZFk46yoZoEfclbUSA3TN91xvivDBuJmF32/IJcw==}
 
   '@ast-grep/setup-lang@0.0.6':
     resolution: {integrity: sha512-aSYZNF5nGQMxnwiA3Lcc8zi0AtpGlug47ADgqCgP/2n7p922FbnW7vo1rbW4kKjW72B/3mDdN7uvYidv8JnPnw==}
+
+  '@ast-grep/setup-lang@0.0.7':
+    resolution: {integrity: sha512-rl+SjaIl94zdF/QSVeOCtYfFjpfNn4XO0pv92WyJNNc6S3Mi1qS4JTUuvJ266rXKjzjMmdcpzDfkTQgXgNjHqg==}
 
   '@babel/runtime@7.29.7':
     resolution: {integrity: sha512-Nq8OhGWiZIZGV6hLHoyAKLLcJihP/xFeBMGJoUrxTX2psI8dCifzLhZISFb+VWS3wFMRDmCGw5R+dOySCqPLhw==}
@@ -763,98 +773,109 @@ packages:
       tree_sitter:
         optional: true
 
-  '@dprint/android-arm64@0.66.3':
-    resolution: {integrity: sha512-G9vOt/7iHEQSGtxAocvRJRnBEoPp+Mfk3MFZ9z43tQ6Fi6jS1hDVv7jd0fjNEwPHmVqyH7l+yBrLotnJtXxUjQ==}
+  '@dprint/android-arm64@0.67.1':
+    resolution: {integrity: sha512-T+Fc1lDec3JqA97p/xt50MZ4PlZXMHxF3nX+UPMhUqQavmR7R3CJcRcKnVr3FzbQTSqbkHkNkMQhZKnYqVOsbA==}
     cpu: [arm64]
     os: [android]
 
-  '@dprint/android-x64@0.66.3':
-    resolution: {integrity: sha512-iV+BWdJr+ln7oEX/gqQ3OilBCgFrhPOYHAXSiFdnfko3OhvkJ1NJLxq0Et7clqJWujR5iEOzSWnle0ch6IFQag==}
+  '@dprint/android-x64@0.67.1':
+    resolution: {integrity: sha512-345pH5LZlenGdoU8X/4ug4LOJs6zGKw59konmYJ91+/xqogGP5vtWh4e5RcMmfoKFUL12iU1lNBzGImsH3wxUQ==}
     cpu: [x64]
     os: [android]
 
-  '@dprint/darwin-arm64@0.66.3':
-    resolution: {integrity: sha512-hBzZSVP6pJJaSipUIK2+NgfAvRarPt6Vf8Bj/z8R0GYqEVUOIJ0cwGk8OF5i8aurflMVI1sSJDG/1/Fza2LP7Q==}
+  '@dprint/darwin-arm64@0.67.1':
+    resolution: {integrity: sha512-DAYcmqf10q6xjdJst9g0uO+hYTDQ9Q1GREg5kr+/CrXBd6Ur3A7oxt+1iqxttGNKPlntRPQow3V1vPLKeF4Phg==}
     cpu: [arm64]
     os: [darwin]
 
-  '@dprint/darwin-x64@0.66.3':
-    resolution: {integrity: sha512-iagyaGFckZAmGonDEsgKWXBAyFDrqsI4yew0zup7pZnHyzMdw26usbkYdE9TGl3/b02FhdhyKqUIDWsjFsrivw==}
+  '@dprint/darwin-x64@0.67.1':
+    resolution: {integrity: sha512-KmHWj5iRtn/N6BPPGysF8KhcVam2L/e4HhXnE2bhhmDZqD4hSLVUy5vBMprKOzdRCagHv3k0uoqRNTNQczH86Q==}
     cpu: [x64]
     os: [darwin]
 
-  '@dprint/freebsd-arm64@0.66.3':
-    resolution: {integrity: sha512-OEPumlS31Q26IUjbJjrj/OY0hqkzIXhr32l98ESqPtEpJVHWCPwJhC9UWWZtrDbHLkBe8q11hVriT4q14xIHQw==}
+  '@dprint/freebsd-arm64@0.67.1':
+    resolution: {integrity: sha512-T5C6HeyukNS/jc+hA1je99/NfWpXDI6aw94kmBQt57lrIb1kKq3i+smY/stffGTtQQJWn5/dZwyQH6ga5Ce2BQ==}
     cpu: [arm64]
     os: [freebsd]
 
-  '@dprint/freebsd-x64@0.66.3':
-    resolution: {integrity: sha512-4yO5KnPXcbkUwiZ1Qbqi/E7a5ZTNcASCtxkhfKVRpE8ou46I3aSQ+704YAS3PR+Z+pi7/DqkKSWgaoDVtC6YlA==}
+  '@dprint/freebsd-x64@0.67.1':
+    resolution: {integrity: sha512-Nh3lww/X52lnlwDCebL/DFPlmtpLeTASZGPz6du+2qZBhxofpK5GLjLw+q0H76CjqoPjsbUSa3iBnPRCebR8wQ==}
     cpu: [x64]
     os: [freebsd]
 
-  '@dprint/linux-arm64-glibc@0.66.3':
-    resolution: {integrity: sha512-ctjITfL+AiZgLw01z7LlOy/GXUKQOhWS1JZsp+mFEh/Loon3YYAZN4aFnOQmV5hEXfw6itiOsJVqqWcPK17VVg==}
+  '@dprint/linux-arm64-glibc@0.67.1':
+    resolution: {integrity: sha512-EEGumMnIuUV4V5oZEOKzeos3E7viI6j85HZRC7IcM1mzhZa8WX5euuIXeUqCanf4S54cxOx0XoJg5u9gUQqLdA==}
     cpu: [arm64]
     os: [linux]
+    libc: [glibc]
 
-  '@dprint/linux-arm64-musl@0.66.3':
-    resolution: {integrity: sha512-oY26JiK9up+33myj679zIBstt3lgObFEPGeXY3mtu/o1eISDr4B82UbdTM1OHjaudc1/0K94dfEbQbNIIEx6bA==}
+  '@dprint/linux-arm64-musl@0.67.1':
+    resolution: {integrity: sha512-CCw4QdGOFLmYUJd8FnAc4gMz8xn3SBNB4W06icI+Jhf0cotEZPp9Eu1ZUV73wqjQYvZlbPPvxjWLUOjPaPRRJw==}
     cpu: [arm64]
     os: [linux]
+    libc: [musl]
 
-  '@dprint/linux-loong64-glibc@0.66.3':
-    resolution: {integrity: sha512-n8JcugIR4s9IEpiX6ICkzEg0QtIWSPzJ/jsXsCqaM0eaZM5q4NS8D+pnPzp2/J49pAamFIErC6hk8N0yuxyVhA==}
+  '@dprint/linux-loong64-glibc@0.67.1':
+    resolution: {integrity: sha512-/7qj3rkKpH8Zc85fLA9SNI8YcMz4dnNRJ8xa6N6Yfu5qrafiEUSmAqqgOkgft+b6sFWYtpvWAJAxb3YSa88/PA==}
     cpu: [loong64]
     os: [linux]
+    libc: [glibc]
 
-  '@dprint/linux-loong64-musl@0.66.3':
-    resolution: {integrity: sha512-WLafVjwZ2su/VUv0sZyLvPTJN2D0ZqOEh46JCiSOLIeNCsf337sm3F3CZpOJsB5BbI4ZGPbmGYmHrKdlKlbeBg==}
+  '@dprint/linux-loong64-musl@0.67.1':
+    resolution: {integrity: sha512-KGIBjmJUMCMye3UsXa3mV/Kbkuzji51iLNx55XM9Moz+ZWY0e3008QnwpoQEjVx8DVwqYfrVXmXr5tKHQqGg3Q==}
     cpu: [loong64]
     os: [linux]
+    libc: [musl]
 
-  '@dprint/linux-ppc64-glibc@0.66.3':
-    resolution: {integrity: sha512-/0OSquodrrZ49qmvyS+mAdqUO+CSoF2KSmWdGXQ0IqUujpO+9YVLbedmGZMQmOphHhSyHH6w1rD0ULXX5k/Vpw==}
+  '@dprint/linux-ppc64-glibc@0.67.1':
+    resolution: {integrity: sha512-js/uY13nJJ2NQlK200C7ib83cAxlkrRGoBy0M6XUzStYtVafxwuMRKes3Y6IAhHL8MtqDVkATGwsCMB9x0DrYQ==}
     cpu: [ppc64]
     os: [linux]
+    libc: [glibc]
 
-  '@dprint/linux-ppc64-musl@0.66.3':
-    resolution: {integrity: sha512-0Psitt2k52KTj8+QxQrL6stRRbl4JEVvGJiONABoIcPWAQbhX4vgcR6FBcH/QV2NNbYSdPQwKElcXMUb5xFu+g==}
+  '@dprint/linux-ppc64-musl@0.67.1':
+    resolution: {integrity: sha512-1XfhPWxfGfWm6bACQB89V0VdOfisc/ZOnMh8pUWy6UwslCr0JM+H5Qq6VPggR/RkYw5Z3Ma8qA+8DCvHi/UJGQ==}
     cpu: [ppc64]
     os: [linux]
+    libc: [musl]
 
-  '@dprint/linux-riscv64-glibc@0.66.3':
-    resolution: {integrity: sha512-vj6C4Me7K8KGKzDVadsdXn2bkjNsxlcjECP/5eeG7En7YKIVCEwwWB3LDJMvhdg3OyfpZxyTqPBBFOgoH/a6eA==}
+  '@dprint/linux-riscv64-glibc@0.67.1':
+    resolution: {integrity: sha512-nVq25T9KQr7ldFmWbcAgYKqJ8Zh2mkhAx3Mx34v5CF7iZ4U5vljDou9+Cs+qHxHFbQJc10lnudLY74A2OCzDyA==}
     cpu: [riscv64]
     os: [linux]
+    libc: [glibc]
 
-  '@dprint/linux-riscv64-musl@0.66.3':
-    resolution: {integrity: sha512-wTJig0lxmeAwjXskaJWhyLdH9lzXWpBKop5I93bez/LmcMw/67Jo/s0zQUxcYlQYEOjxLuk2kqHwCb7QDUxghA==}
+  '@dprint/linux-riscv64-musl@0.67.1':
+    resolution: {integrity: sha512-ccitzejzb1bNbbR0fWm3DI+gF9zBmV1G7DFwqs1jH3aGpHS6UEAY5bhIRDHDOXZIl73yl6omuVyhrGftP3Bx7Q==}
     cpu: [riscv64]
     os: [linux]
+    libc: [musl]
 
-  '@dprint/linux-s390x-glibc@0.66.3':
-    resolution: {integrity: sha512-KXWjmqI6OKg2R4McX8J485HoUNRlGv3JhXD5FhaFFTBVqJ4wW/bs6X0qVNIWi0W1/GvQedmA3mP4C3IkplCj9Q==}
+  '@dprint/linux-s390x-glibc@0.67.1':
+    resolution: {integrity: sha512-u/n5VW70k35Yr6+j4B2XfS7c0mUINXJuugdIyaxM4x5BKR2CP8BAAUQ81tLon7Vi2u10ouqVxEaF1GtZhLUAYw==}
     cpu: [s390x]
     os: [linux]
+    libc: [glibc]
 
-  '@dprint/linux-x64-glibc@0.66.3':
-    resolution: {integrity: sha512-b89y6CU68YJlFFoy1v3nR+4ShmS13RT/0aIW1wzeTUgPT9IwuP/RzvAogkanOqVfyUco81gDcxR47EUAme5O6Q==}
+  '@dprint/linux-x64-glibc@0.67.1':
+    resolution: {integrity: sha512-AV5k87oj+ntrRvPkJlAhjuUq25j7C9/0KKz//eoH/uG6HQHMK2th+XD6lkfbBeOY11Xx8+ZDKblEJmhNOZ7qSg==}
     cpu: [x64]
     os: [linux]
+    libc: [glibc]
 
-  '@dprint/linux-x64-musl@0.66.3':
-    resolution: {integrity: sha512-qmz/FKE32HlGyv2nrtNL5iEErVNwQdkehuHGSwL8qRSYnuk08jsJZLvQ8hVjTpsIfZBJOkAlYcxBU8piK7gMbQ==}
+  '@dprint/linux-x64-musl@0.67.1':
+    resolution: {integrity: sha512-O4PBHH22p36z69tOhWgBtI+xZIGI/yczTprbYXYWlXN0+pbTET+lJ4j5wTFzoddfzXPnYCH7lMNYR6osc3kAmg==}
     cpu: [x64]
     os: [linux]
+    libc: [musl]
 
-  '@dprint/win32-arm64@0.66.3':
-    resolution: {integrity: sha512-56bSheV+aOBkKBxCW4bxHcIq+njIEkCaDdVSIL2SeY1dFyItOHGLZ8RKB6Wo2X0q8zgpQv0ekIkjaEFdsf1fbg==}
+  '@dprint/win32-arm64@0.67.1':
+    resolution: {integrity: sha512-qkKuSvEo+G4fLmxdbLveseM47VACqeXOkXu/qXFZCQeyW7HU71SAbmxYbJJR3PVzug2t4rYuZFYKbFXXvYuZUA==}
     cpu: [arm64]
     os: [win32]
 
-  '@dprint/win32-x64@0.66.3':
-    resolution: {integrity: sha512-aqysXFDdCMszvQRdlI4L1CMzT382b3tEC++8FbOj8WxaUzHxtdDQNInJx9O8F3eyJZO5KJeLFHa4+FpGhrwxuA==}
+  '@dprint/win32-x64@0.67.1':
+    resolution: {integrity: sha512-SwFstyrQc+m6UCr+jzv+noaBksdSaEVfv1eRzdpa1tGgsgFgbLo0i/ITBMMai/cIkQ3M8X56LjiNoknjFzQrFQ==}
     cpu: [x64]
     os: [win32]
 
@@ -1082,8 +1103,8 @@ packages:
     resolution: {integrity: sha512-WkrWp9GR4KXfKGYzOLmTuGVi1UWFfws377n9cc55/tb6DuqyF6pcQ5AbiHEshaDpY9v6oaSr2XCDidGmMwdzIA==}
     engines: {node: '>=8'}
 
-  dprint@0.66.3:
-    resolution: {integrity: sha512-IQ676qiw+XSzz3RN0SHTNGXz7cLk5FK7/1fTgpbfCjn8R/9xJ5PkdmAtlco7vVwKpTMoXRH2qeKTpsXFJHSQhA==}
+  dprint@0.67.1:
+    resolution: {integrity: sha512-xs37SMr5fUg7SUyma6O6s3IvGRJFPh77hWwXnDqNUPhxi3mfXzB3AhriEWeagHDagzhwPmutWUlk9L1hZYIlgg==}
     hasBin: true
 
   enquirer@2.4.1:
@@ -1707,11 +1728,17 @@ snapshots:
       '@ast-grep/napi-win32-ia32-msvc': 0.51.3
       '@ast-grep/napi-win32-x64-msvc': 0.51.3
 
+  '@ast-grep/nursery@0.0.10':
+    dependencies:
+      '@ast-grep/napi': 0.51.3
+
   '@ast-grep/nursery@0.0.9':
     dependencies:
       '@ast-grep/napi': 0.40.5
 
   '@ast-grep/setup-lang@0.0.6': {}
+
+  '@ast-grep/setup-lang@0.0.7': {}
 
   '@babel/runtime@7.29.7': {}
 
@@ -1858,67 +1885,67 @@ snapshots:
       human-id: 4.2.0
       prettier: 2.8.8
 
-  '@derekstride/tree-sitter-sql@0.3.11(tree-sitter@0.22.4)':
+  '@derekstride/tree-sitter-sql@0.3.11(tree-sitter@0.21.1)':
     dependencies:
       node-addon-api: 7.1.1
       node-gyp-build: 4.8.4
-      tree-sitter: 0.22.4
+      tree-sitter: 0.21.1
 
-  '@dprint/android-arm64@0.66.3':
+  '@dprint/android-arm64@0.67.1':
     optional: true
 
-  '@dprint/android-x64@0.66.3':
+  '@dprint/android-x64@0.67.1':
     optional: true
 
-  '@dprint/darwin-arm64@0.66.3':
+  '@dprint/darwin-arm64@0.67.1':
     optional: true
 
-  '@dprint/darwin-x64@0.66.3':
+  '@dprint/darwin-x64@0.67.1':
     optional: true
 
-  '@dprint/freebsd-arm64@0.66.3':
+  '@dprint/freebsd-arm64@0.67.1':
     optional: true
 
-  '@dprint/freebsd-x64@0.66.3':
+  '@dprint/freebsd-x64@0.67.1':
     optional: true
 
-  '@dprint/linux-arm64-glibc@0.66.3':
+  '@dprint/linux-arm64-glibc@0.67.1':
     optional: true
 
-  '@dprint/linux-arm64-musl@0.66.3':
+  '@dprint/linux-arm64-musl@0.67.1':
     optional: true
 
-  '@dprint/linux-loong64-glibc@0.66.3':
+  '@dprint/linux-loong64-glibc@0.67.1':
     optional: true
 
-  '@dprint/linux-loong64-musl@0.66.3':
+  '@dprint/linux-loong64-musl@0.67.1':
     optional: true
 
-  '@dprint/linux-ppc64-glibc@0.66.3':
+  '@dprint/linux-ppc64-glibc@0.67.1':
     optional: true
 
-  '@dprint/linux-ppc64-musl@0.66.3':
+  '@dprint/linux-ppc64-musl@0.67.1':
     optional: true
 
-  '@dprint/linux-riscv64-glibc@0.66.3':
+  '@dprint/linux-riscv64-glibc@0.67.1':
     optional: true
 
-  '@dprint/linux-riscv64-musl@0.66.3':
+  '@dprint/linux-riscv64-musl@0.67.1':
     optional: true
 
-  '@dprint/linux-s390x-glibc@0.66.3':
+  '@dprint/linux-s390x-glibc@0.67.1':
     optional: true
 
-  '@dprint/linux-x64-glibc@0.66.3':
+  '@dprint/linux-x64-glibc@0.67.1':
     optional: true
 
-  '@dprint/linux-x64-musl@0.66.3':
+  '@dprint/linux-x64-musl@0.67.1':
     optional: true
 
-  '@dprint/win32-arm64@0.66.3':
+  '@dprint/win32-arm64@0.67.1':
     optional: true
 
-  '@dprint/win32-x64@0.66.3':
+  '@dprint/win32-x64@0.67.1':
     optional: true
 
   '@inquirer/external-editor@1.0.3(@types/node@24.19.5)':
@@ -2020,11 +2047,11 @@ snapshots:
     optionalDependencies:
       tree-sitter: 0.22.4
 
-  '@tree-sitter-grammars/tree-sitter-markdown@0.3.2(tree-sitter@0.22.4)':
+  '@tree-sitter-grammars/tree-sitter-markdown@0.3.2(tree-sitter@0.21.1)':
     dependencies:
       node-addon-api: 8.3.1
       node-gyp-build: 4.8.4
-      tree-sitter: 0.22.4
+      tree-sitter: 0.21.1
 
   '@tree-sitter-grammars/tree-sitter-toml@0.7.0(tree-sitter@0.22.4)':
     dependencies:
@@ -2085,27 +2112,27 @@ snapshots:
     dependencies:
       path-type: 4.0.0
 
-  dprint@0.66.3:
+  dprint@0.67.1:
     optionalDependencies:
-      '@dprint/android-arm64': 0.66.3
-      '@dprint/android-x64': 0.66.3
-      '@dprint/darwin-arm64': 0.66.3
-      '@dprint/darwin-x64': 0.66.3
-      '@dprint/freebsd-arm64': 0.66.3
-      '@dprint/freebsd-x64': 0.66.3
-      '@dprint/linux-arm64-glibc': 0.66.3
-      '@dprint/linux-arm64-musl': 0.66.3
-      '@dprint/linux-loong64-glibc': 0.66.3
-      '@dprint/linux-loong64-musl': 0.66.3
-      '@dprint/linux-ppc64-glibc': 0.66.3
-      '@dprint/linux-ppc64-musl': 0.66.3
-      '@dprint/linux-riscv64-glibc': 0.66.3
-      '@dprint/linux-riscv64-musl': 0.66.3
-      '@dprint/linux-s390x-glibc': 0.66.3
-      '@dprint/linux-x64-glibc': 0.66.3
-      '@dprint/linux-x64-musl': 0.66.3
-      '@dprint/win32-arm64': 0.66.3
-      '@dprint/win32-x64': 0.66.3
+      '@dprint/android-arm64': 0.67.1
+      '@dprint/android-x64': 0.67.1
+      '@dprint/darwin-arm64': 0.67.1
+      '@dprint/darwin-x64': 0.67.1
+      '@dprint/freebsd-arm64': 0.67.1
+      '@dprint/freebsd-x64': 0.67.1
+      '@dprint/linux-arm64-glibc': 0.67.1
+      '@dprint/linux-arm64-musl': 0.67.1
+      '@dprint/linux-loong64-glibc': 0.67.1
+      '@dprint/linux-loong64-musl': 0.67.1
+      '@dprint/linux-ppc64-glibc': 0.67.1
+      '@dprint/linux-ppc64-musl': 0.67.1
+      '@dprint/linux-riscv64-glibc': 0.67.1
+      '@dprint/linux-riscv64-musl': 0.67.1
+      '@dprint/linux-s390x-glibc': 0.67.1
+      '@dprint/linux-x64-glibc': 0.67.1
+      '@dprint/linux-x64-musl': 0.67.1
+      '@dprint/win32-arm64': 0.67.1
+      '@dprint/win32-x64': 0.67.1
 
   enquirer@2.4.1:
     dependencies:
@@ -2351,12 +2378,12 @@ snapshots:
     dependencies:
       is-number: 7.0.0
 
-  tree-sitter-angular@0.9.2(tree-sitter@0.22.4):
+  tree-sitter-angular@0.9.2(tree-sitter@0.21.1):
     dependencies:
       node-addon-api: 8.8.0
       node-gyp-build: 4.8.4
-      tree-sitter: 0.22.4
-      tree-sitter-html: 0.23.2(tree-sitter@0.22.4)
+      tree-sitter: 0.21.1
+      tree-sitter-html: 0.23.2(tree-sitter@0.21.1)
 
   tree-sitter-bash@0.25.1:
     dependencies:
@@ -2406,11 +2433,11 @@ snapshots:
     dependencies:
       nan: 2.22.2
 
-  tree-sitter-elixir@0.3.5(tree-sitter@0.22.4):
+  tree-sitter-elixir@0.3.5(tree-sitter@0.21.1):
     dependencies:
       node-addon-api: 7.1.1
       node-gyp-build: 4.8.4
-      tree-sitter: 0.22.4
+      tree-sitter: 0.21.1
 
   tree-sitter-gdscript@6.1.0(tree-sitter@0.21.1):
     dependencies:
@@ -2419,17 +2446,17 @@ snapshots:
     optionalDependencies:
       tree-sitter: 0.21.1
 
-  tree-sitter-glimmer-javascript@0.2.0(tree-sitter@0.22.4):
+  tree-sitter-glimmer-javascript@0.2.0(tree-sitter@0.21.1):
     dependencies:
       node-addon-api: 8.5.0
       node-gyp-build: 4.8.4
-      tree-sitter: 0.22.4
+      tree-sitter: 0.21.1
 
-  tree-sitter-glimmer-typescript@0.3.0(tree-sitter@0.22.4):
+  tree-sitter-glimmer-typescript@0.3.0(tree-sitter@0.21.1):
     dependencies:
       node-addon-api: 8.5.0
       node-gyp-build: 4.8.4
-      tree-sitter: 0.22.4
+      tree-sitter: 0.21.1
 
   tree-sitter-go@0.25.0:
     dependencies:
@@ -2449,13 +2476,6 @@ snapshots:
       node-gyp-build: 4.8.4
     optionalDependencies:
       tree-sitter: 0.21.1
-
-  tree-sitter-html@0.23.2(tree-sitter@0.22.4):
-    dependencies:
-      node-addon-api: 8.3.1
-      node-gyp-build: 4.8.4
-    optionalDependencies:
-      tree-sitter: 0.22.4
 
   tree-sitter-java@0.23.5(tree-sitter@0.21.1):
     dependencies:
@@ -2483,11 +2503,11 @@ snapshots:
     optionalDependencies:
       tree-sitter: 0.21.1
 
-  tree-sitter-kotlin@0.3.8(tree-sitter@0.22.4):
+  tree-sitter-kotlin@0.3.8(tree-sitter@0.21.1):
     dependencies:
       node-addon-api: 7.1.1
       node-gyp-build: 4.8.4
-      tree-sitter: 0.22.4
+      tree-sitter: 0.21.1
 
   tree-sitter-php@0.24.2(tree-sitter@0.22.4):
     dependencies:
@@ -2542,7 +2562,6 @@ snapshots:
     dependencies:
       node-addon-api: 8.8.0
       node-gyp-build: 4.8.4
-    optional: true
 
   tree-sitter@0.22.4:
     dependencies:
