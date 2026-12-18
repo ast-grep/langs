@@ -37,7 +37,7 @@
   },
   "devDependencies": {
     "@ast-grep/nursery": "0.0.10",
-    "@derekstride/tree-sitter-sql": "0.3.11",
+    "@derekstride/tree-sitter-sql": "0.3.13",
     "tree-sitter-cli": "0.26.7"
   },
   "publishConfig": {
