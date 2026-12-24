@@ -25,14 +25,14 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-angular:
         specifier: 0.9.2
-        version: 0.9.2(tree-sitter@0.22.4)
+        version: 0.9.2(tree-sitter@0.21.1)
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -41,11 +41,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-bash:
         specifier: 0.25.1
         version: 0.25.1
@@ -57,11 +57,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-bicep:
         specifier: 1.1.0
         version: 1.1.0(tree-sitter@0.22.4)
@@ -73,11 +73,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-c:
         specifier: 0.24.1
         version: 0.24.1(tree-sitter@0.22.4)
@@ -89,11 +89,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -105,14 +105,14 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-c-sharp:
-        specifier: 0.23.5
-        version: 0.23.5
+        specifier: 0.25.1
+        version: 0.25.1
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -121,11 +121,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -137,11 +137,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -153,17 +153,17 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
       tree-sitter-elixir:
         specifier: 0.3.5
-        version: 0.3.5(tree-sitter@0.22.4)
+        version: 0.3.5(tree-sitter@0.21.1)
 
   packages/gdscript:
     dependencies:
@@ -185,43 +185,43 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
       tree-sitter-glimmer-javascript:
         specifier: 0.2.0
-        version: 0.2.0(tree-sitter@0.22.4)
+        version: 0.2.0(tree-sitter@0.21.1)
 
   packages/glimmer-typescript:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
       tree-sitter-glimmer-typescript:
         specifier: 0.3.0
-        version: 0.3.0(tree-sitter@0.22.4)
+        version: 0.3.0(tree-sitter@0.21.1)
 
   packages/go:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -233,11 +233,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -249,11 +249,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -265,11 +265,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -281,11 +281,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -297,11 +297,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -313,27 +313,27 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
       tree-sitter-kotlin:
         specifier: 0.3.8
-        version: 0.3.8(tree-sitter@0.22.4)
+        version: 0.3.8(tree-sitter@0.21.1)
 
   packages/lua:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       '@tree-sitter-grammars/tree-sitter-lua':
         specifier: 0.4.1
         version: 0.4.1(tree-sitter@0.22.4)
@@ -345,14 +345,14 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       '@tree-sitter-grammars/tree-sitter-markdown':
         specifier: 0.3.2
-        version: 0.3.2(tree-sitter@0.22.4)
+        version: 0.3.2(tree-sitter@0.21.1)
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -361,11 +361,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -377,11 +377,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -393,11 +393,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -409,11 +409,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -425,11 +425,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -441,14 +441,14 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       '@derekstride/tree-sitter-sql':
         specifier: 0.3.11
-        version: 0.3.11(tree-sitter@0.22.4)
+        version: 0.3.11(tree-sitter@0.21.1)
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -457,11 +457,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -473,7 +473,7 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: workspace:*
@@ -489,11 +489,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -505,11 +505,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       tree-sitter-cli:
         specifier: 0.26.7
         version: 0.26.7
@@ -521,11 +521,11 @@ importers:
     dependencies:
       '@ast-grep/setup-lang':
         specifier: 0.0.7
-        version: link:../../scripts/setup
+        version: 0.0.7
     devDependencies:
       '@ast-grep/nursery':
         specifier: 0.0.10
-        version: link:../../scripts/nursery
+        version: 0.0.10
       '@tree-sitter-grammars/tree-sitter-yaml':
         specifier: 0.7.1
         version: 0.7.1(tree-sitter@0.22.4)
@@ -608,6 +608,7 @@ packages:
     engines: {node: '>= 20.0.0'}
     cpu: [arm64]
     os: [linux]
+    libc: [glibc]
 
   '@ast-grep/napi-linux-arm64-musl@0.40.5':
     resolution: {integrity: sha512-/qKsmds5FMoaEj6FdNzepbmLMtlFuBLdrAn9GIWCqOIcVcYvM1Nka8+mncfeXB/MFZKOrzQsQdPTWqrrQzXLrA==}
@@ -620,6 +621,7 @@ packages:
     engines: {node: '>= 20.0.0'}
     cpu: [arm64]
     os: [linux]
+    libc: [musl]
 
   '@ast-grep/napi-linux-x64-gnu@0.40.5':
     resolution: {integrity: sha512-DP4oDbq7f/1A2hRTFLhJfDFR6aI5mRWdEfKfHzRItmlKsR9WlcEl1qDJs/zX9R2EEtIDsSKRzuJNfJllY3/W8Q==}
@@ -632,6 +634,7 @@ packages:
     engines: {node: '>= 20.0.0'}
     cpu: [x64]
     os: [linux]
+    libc: [glibc]
 
   '@ast-grep/napi-linux-x64-musl@0.40.5':
     resolution: {integrity: sha512-BRZUvVBPUNpWPo6Ns8chXVzxHPY+k9gpsubGTHy92Q26ecZULd/dTkWWdnvfhRqttsSQ9Pe/XQdi5+hDQ6RYcg==}
@@ -644,6 +647,7 @@ packages:
     engines: {node: '>= 20.0.0'}
     cpu: [x64]
     os: [linux]
+    libc: [musl]
 
   '@ast-grep/napi-win32-arm64-msvc@0.40.5':
     resolution: {integrity: sha512-y95zSEwc7vhxmcrcH0GnK4ZHEBQrmrszRBNQovzaciF9GUqEcCACNLoBesn4V47IaOp4fYgD2/EhGRTIBFb2Ug==}
@@ -689,11 +693,17 @@ packages:
     resolution: {integrity: sha512-C+AWyTwnOGXnZ1UnRbnLgsdcmKLTUSi2qATC8dUYQ43E0x4QGLevfpw9bwrmSUM31K3PK5bB/nII0AHj772pZA==}
     engines: {node: '>= 20.0.0'}
 
+  '@ast-grep/nursery@0.0.10':
+    resolution: {integrity: sha512-VDYiwszz/LAJxRIS3TSl43ZUN+ct7QULmEqi8rngRFppLxIjqgSXfWsDn8sx9Qv2cnICUSAZLmNpXfWBPQv2Rw==}
+
   '@ast-grep/nursery@0.0.9':
     resolution: {integrity: sha512-a2jsZs27TikOg35gRIfmSDzcEZLuki3pVhwmndSY7tfkn2AZFk46yoZoEfclbUSA3TN91xvivDBuJmF32/IJcw==}
 
   '@ast-grep/setup-lang@0.0.6':
     resolution: {integrity: sha512-aSYZNF5nGQMxnwiA3Lcc8zi0AtpGlug47ADgqCgP/2n7p922FbnW7vo1rbW4kKjW72B/3mDdN7uvYidv8JnPnw==}
+
+  '@ast-grep/setup-lang@0.0.7':
+    resolution: {integrity: sha512-rl+SjaIl94zdF/QSVeOCtYfFjpfNn4XO0pv92WyJNNc6S3Mi1qS4JTUuvJ266rXKjzjMmdcpzDfkTQgXgNjHqg==}
 
   '@babel/runtime@7.29.7':
     resolution: {integrity: sha512-Nq8OhGWiZIZGV6hLHoyAKLLcJihP/xFeBMGJoUrxTX2psI8dCifzLhZISFb+VWS3wFMRDmCGw5R+dOySCqPLhw==}
@@ -1398,8 +1408,8 @@ packages:
       tree-sitter:
         optional: true
 
-  tree-sitter-c-sharp@0.23.5:
-    resolution: {integrity: sha512-xJGOeXPMmld0nES5+080N/06yY6LQi+KWGWV4LfZaZe6srJPtUtfhIbRSN7EZN6IaauzW28v6W4QHFwmeUW6HQ==}
+  tree-sitter-c-sharp@0.25.1:
+    resolution: {integrity: sha512-o3hDIDjf82UfjCSK7stxXpOfmFL0up7TQ7cGrbEXrTr3s0OxWfaaPi396mpnKA6J9C8eZUSapczC4O6ZZTc3FQ==}
     peerDependencies:
       tree-sitter: ^0.25.0
     peerDependenciesMeta:
@@ -1707,11 +1717,17 @@ snapshots:
       '@ast-grep/napi-win32-ia32-msvc': 0.51.3
       '@ast-grep/napi-win32-x64-msvc': 0.51.3
 
+  '@ast-grep/nursery@0.0.10':
+    dependencies:
+      '@ast-grep/napi': 0.51.3
+
   '@ast-grep/nursery@0.0.9':
     dependencies:
       '@ast-grep/napi': 0.40.5
 
   '@ast-grep/setup-lang@0.0.6': {}
+
+  '@ast-grep/setup-lang@0.0.7': {}
 
   '@babel/runtime@7.29.7': {}
 
@@ -1858,11 +1874,11 @@ snapshots:
       human-id: 4.2.0
       prettier: 2.8.8
 
-  '@derekstride/tree-sitter-sql@0.3.11(tree-sitter@0.22.4)':
+  '@derekstride/tree-sitter-sql@0.3.11(tree-sitter@0.21.1)':
     dependencies:
       node-addon-api: 7.1.1
       node-gyp-build: 4.8.4
-      tree-sitter: 0.22.4
+      tree-sitter: 0.21.1
 
   '@dprint/android-arm64@0.66.3':
     optional: true
@@ -2020,11 +2036,11 @@ snapshots:
     optionalDependencies:
       tree-sitter: 0.22.4
 
-  '@tree-sitter-grammars/tree-sitter-markdown@0.3.2(tree-sitter@0.22.4)':
+  '@tree-sitter-grammars/tree-sitter-markdown@0.3.2(tree-sitter@0.21.1)':
     dependencies:
       node-addon-api: 8.3.1
       node-gyp-build: 4.8.4
-      tree-sitter: 0.22.4
+      tree-sitter: 0.21.1
 
   '@tree-sitter-grammars/tree-sitter-toml@0.7.0(tree-sitter@0.22.4)':
     dependencies:
@@ -2351,12 +2367,12 @@ snapshots:
     dependencies:
       is-number: 7.0.0
 
-  tree-sitter-angular@0.9.2(tree-sitter@0.22.4):
+  tree-sitter-angular@0.9.2(tree-sitter@0.21.1):
     dependencies:
       node-addon-api: 8.8.0
       node-gyp-build: 4.8.4
-      tree-sitter: 0.22.4
-      tree-sitter-html: 0.23.2(tree-sitter@0.22.4)
+      tree-sitter: 0.21.1
+      tree-sitter-html: 0.23.2(tree-sitter@0.21.1)
 
   tree-sitter-bash@0.25.1:
     dependencies:
@@ -2370,7 +2386,7 @@ snapshots:
     optionalDependencies:
       tree-sitter: 0.22.4
 
-  tree-sitter-c-sharp@0.23.5:
+  tree-sitter-c-sharp@0.25.1:
     dependencies:
       node-addon-api: 8.8.0
       node-gyp-build: 4.8.4
@@ -2406,11 +2422,11 @@ snapshots:
     dependencies:
       nan: 2.22.2
 
-  tree-sitter-elixir@0.3.5(tree-sitter@0.22.4):
+  tree-sitter-elixir@0.3.5(tree-sitter@0.21.1):
     dependencies:
       node-addon-api: 7.1.1
       node-gyp-build: 4.8.4
-      tree-sitter: 0.22.4
+      tree-sitter: 0.21.1
 
   tree-sitter-gdscript@6.1.0(tree-sitter@0.21.1):
     dependencies:
@@ -2419,17 +2435,17 @@ snapshots:
     optionalDependencies:
       tree-sitter: 0.21.1
 
-  tree-sitter-glimmer-javascript@0.2.0(tree-sitter@0.22.4):
+  tree-sitter-glimmer-javascript@0.2.0(tree-sitter@0.21.1):
     dependencies:
       node-addon-api: 8.5.0
       node-gyp-build: 4.8.4
-      tree-sitter: 0.22.4
+      tree-sitter: 0.21.1
 
-  tree-sitter-glimmer-typescript@0.3.0(tree-sitter@0.22.4):
+  tree-sitter-glimmer-typescript@0.3.0(tree-sitter@0.21.1):
     dependencies:
       node-addon-api: 8.5.0
       node-gyp-build: 4.8.4
-      tree-sitter: 0.22.4
+      tree-sitter: 0.21.1
 
   tree-sitter-go@0.25.0:
     dependencies:
@@ -2449,13 +2465,6 @@ snapshots:
       node-gyp-build: 4.8.4
     optionalDependencies:
       tree-sitter: 0.21.1
-
-  tree-sitter-html@0.23.2(tree-sitter@0.22.4):
-    dependencies:
-      node-addon-api: 8.3.1
-      node-gyp-build: 4.8.4
-    optionalDependencies:
-      tree-sitter: 0.22.4
 
   tree-sitter-java@0.23.5(tree-sitter@0.21.1):
     dependencies:
@@ -2483,11 +2492,11 @@ snapshots:
     optionalDependencies:
       tree-sitter: 0.21.1
 
-  tree-sitter-kotlin@0.3.8(tree-sitter@0.22.4):
+  tree-sitter-kotlin@0.3.8(tree-sitter@0.21.1):
     dependencies:
       node-addon-api: 7.1.1
       node-gyp-build: 4.8.4
-      tree-sitter: 0.22.4
+      tree-sitter: 0.21.1
 
   tree-sitter-php@0.24.2(tree-sitter@0.22.4):
     dependencies:
@@ -2542,7 +2551,6 @@ snapshots:
     dependencies:
       node-addon-api: 8.8.0
       node-gyp-build: 4.8.4
-    optional: true
 
   tree-sitter@0.22.4:
     dependencies:
